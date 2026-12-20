@@ -1,5 +1,12 @@
 # @heyclaude/mcp Changelog
 
+## [1.1.0](https://github.com/JSONbored/awesome-claude/compare/mcp-v1.0.0...mcp-v1.1.0) (2026-12-20)
+
+
+### Features
+
+* **mcp:** track hosted MCP conversations, discovery and outcomes in PostHog ([#6363](https://github.com/JSONbored/awesome-claude/issues/6363)) ([ca07680](https://github.com/JSONbored/awesome-claude/commit/ca076807177a20265ce609704dec425445ad0fca))
+
 ## [1.0.0](https://github.com/JSONbored/awesome-claude/compare/mcp-v0.20.0...mcp-v1.0.0) (2026-12-19)
 
 
